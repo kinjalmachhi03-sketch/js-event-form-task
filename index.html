@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Employee Registration</h1>
+        <p>Register your employee details</p>
+
+        <form id="employeeForm">
+
+            <label>Employee Name</label>
+            <input type="text" id="name" placeholder="Enter employee name">
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter email">
+
+            <label>Department</label>
+            <select id="department">
+                <option value="">Select Department</option>
+                <option value="IT">IT</option>
+                <option value="HR">HR</option>
+                <option value="Sales">Sales</option>
+                <option value="Finance">Finance</option>
+            </select>
+
+            <label>Salary</label>
+            <input type="number" id="salary" placeholder="Enter salary">
+
+            <button type="submit">Register Employee</button>
+
+        </form>
+
+        <div id="message"></div>
+
+        <h2>Employee List</h2>
+        <div id="employeeList"></div>
+
+        <h2>Employee Statistics</h2>
+        <div id="statistics"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

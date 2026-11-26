@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #d8c3a5, #f3e9dc, #c6a989);
+    color: #3e2723;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    background: #fffaf3;
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(76, 45, 28, 0.18);
+    border: 1px solid #e6d5c3;
+}
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 800;
+    color: #5d4037;
+    margin-bottom: 8px;
+}
+
+.container > p {
+    text-align: center;
+    color: #8d6e63;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+#employeeForm {
+    background: #f5ede3;
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #e0cdb8;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #5d4037;
+    margin: 16px 0 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1.5px solid #d6bda5;
+    border-radius: 10px;
+    background: #fffdf9;
+    color: #4e342e;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #795548;
+    box-shadow: 0 0 0 4px rgba(121, 85, 72, 0.12);
+}
+
+#employeeForm button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #795548, #4e342e);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#employeeForm button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(78, 52, 46, 0.25);
+}
+
+#message {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+h2 {
+    margin: 35px 0 18px;
+    color: #5d4037;
+    font-size: 22px;
+    border-left: 5px solid #8d6e63;
+    padding-left: 12px;
+}
+
+.employee-card {
+    background: #fffdf9;
+    padding: 22px;
+    margin-bottom: 16px;
+    border-radius: 14px;
+    border: 1px solid #e6d5c3;
+    border-left: 5px solid #8d6e63;
+    box-shadow: 0 5px 18px rgba(78, 52, 46, 0.07);
+    transition: 0.3s;
+}
+
+.employee-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(78, 52, 46, 0.14);
+}
+
+.employee-card h3 {
+    color: #5d4037;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.employee-card p {
+    color: #8d6e63;
+    font-size: 14px;
+    margin: 7px 0;
+}
+
+.employee-card .delete-btn {
+    width: auto;
+    min-width: 110px;
+    padding: 10px 18px;
+    margin-top: 14px;
+    background: #a94438;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.employee-card .delete-btn:hover {
+    background: #7f2822;
+    transform: scale(1.04);
+}
+
+#statistics .employee-card {
+    background: linear-gradient(135deg, #efe1d1, #f8efe5);
+    border-left: 5px solid #795548;
+}
+
+#statistics h3 {
+    color: #5d4037;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 18px 12px;
+    }
+
+    .container {
+        padding: 20px 15px;
+        border-radius: 16px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    #employeeForm {
+        padding: 17px;
+    }
+
+    .employee-card {
+        padding: 17px;
+    }
+}
